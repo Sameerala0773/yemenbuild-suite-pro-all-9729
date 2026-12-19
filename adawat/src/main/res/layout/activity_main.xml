@@ -1,0 +1,1028 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_midnight"
+    android:layoutDirection="rtl"
+    android:orientation="vertical">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_hero"
+        android:orientation="vertical"
+        android:paddingHorizontal="16dp"
+        android:paddingTop="14dp"
+        android:paddingBottom="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="⚡ أدوات Firebase الشاملة"
+                    android:textColor="@color/gold_soft"
+                    android:textSize="17sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="تهيئة أي مشروع جديد أو جود كارد بالكامل بدون متصفح"
+                    android:textColor="@color/text_muted"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/btnQuickHelp"
+                android:layout_width="wrap_content"
+                android:layout_height="34dp"
+                android:background="@drawable/bg_pill_dark"
+                android:gravity="center"
+                android:paddingHorizontal="12dp"
+                android:text="❓ دليل"
+                android:textColor="@color/text_light"
+                android:textSize="11.5sp"
+                android:textStyle="bold" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/tvAuthStatus"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="🔒 غير متصل"
+                android:textColor="@color/emerald_accent"
+                android:textSize="11.5sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvActiveProject"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_pill_dark"
+                android:paddingHorizontal="10dp"
+                android:paddingVertical="4dp"
+                android:text="لا يوجد مشروع نشط"
+                android:textColor="@color/gold_soft"
+                android:textSize="11sp" />
+        </LinearLayout>
+
+        <!-- 6 Navigation Tabs -->
+        <HorizontalScrollView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:scrollbars="none">
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tabAi"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_pill_gold"
+                    android:gravity="center"
+                    android:paddingHorizontal="14dp"
+                    android:text="✨ المساعد"
+                    android:textColor="@color/gold_soft"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tabProject"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_pill_dark"
+                    android:gravity="center"
+                    android:paddingHorizontal="14dp"
+                    android:text="🚀 المشروع"
+                    android:textColor="@color/text_muted"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tabData"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_pill_dark"
+                    android:gravity="center"
+                    android:paddingHorizontal="14dp"
+                    android:text="🗂️ البيانات"
+                    android:textColor="@color/text_muted"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tabRules"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_pill_dark"
+                    android:gravity="center"
+                    android:paddingHorizontal="14dp"
+                    android:text="🛡️ القواعد"
+                    android:textColor="@color/text_muted"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tabAudit"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:layout_marginEnd="6dp"
+                    android:background="@drawable/bg_pill_dark"
+                    android:gravity="center"
+                    android:paddingHorizontal="14dp"
+                    android:text="🔍 الفحص"
+                    android:textColor="@color/text_muted"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/tabLinks"
+                    android:layout_width="wrap_content"
+                    android:layout_height="36dp"
+                    android:background="@drawable/bg_pill_dark"
+                    android:gravity="center"
+                    android:paddingHorizontal="14dp"
+                    android:text="🔗 الروابط"
+                    android:textColor="@color/text_muted"
+                    android:textSize="12sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+        </HorizontalScrollView>
+    </LinearLayout>
+
+    <!-- Main Scrollable Body -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="14dp">
+
+            <!-- ==================== TAB 0: AI ASSISTANT ==================== -->
+            <LinearLayout
+                android:id="@+id/secAi"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="visible">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <LinearLayout
+                            android:layout_width="0dp"
+                            android:layout_height="wrap_content"
+                            android:layout_weight="1"
+                            android:orientation="vertical">
+
+                            <TextView
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="✨ المساعد الذكي لإدارة المشاريع"
+                                android:textColor="@color/gold_soft"
+                                android:textSize="14.5sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/tvGeminiSubtitle"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:text="ينفّذ جميع أوامر Firebase والمشاريع فوراً بدون أي مفتاح"
+                                android:textColor="@color/text_muted"
+                                android:textSize="11sp" />
+                        </LinearLayout>
+
+                        <TextView
+                            android:id="@+id/btnGeminiApiKey"
+                            android:layout_width="wrap_content"
+                            android:layout_height="32dp"
+                            android:background="@drawable/bg_pill_dark"
+                            android:gravity="center"
+                            android:paddingHorizontal="10dp"
+                            android:text="🧹 مسح"
+                            android:textColor="@color/text_light"
+                            android:textSize="11sp" />
+                    </LinearLayout>
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:scrollbars="none">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView
+                                android:id="@+id/chipGemCreateStore"
+                                android:layout_width="wrap_content"
+                                android:layout_height="32dp"
+                                android:layout_marginEnd="6dp"
+                                android:background="@drawable/bg_pill_emerald"
+                                android:gravity="center"
+                                android:paddingHorizontal="12dp"
+                                android:text="⚡ إنشاء مشروع"
+                                android:textColor="@color/emerald_accent"
+                                android:textSize="11.5sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/chipGemSecureRules"
+                                android:layout_width="wrap_content"
+                                android:layout_height="32dp"
+                                android:layout_marginEnd="6dp"
+                                android:background="@drawable/bg_pill_gold"
+                                android:gravity="center"
+                                android:paddingHorizontal="12dp"
+                                android:text="🛡️ تأمين القواعد"
+                                android:textColor="@color/gold_soft"
+                                android:textSize="11.5sp"
+                                android:textStyle="bold" />
+
+                            <TextView
+                                android:id="@+id/chipGemAudit"
+                                android:layout_width="wrap_content"
+                                android:layout_height="32dp"
+                                android:layout_marginEnd="6dp"
+                                android:background="@drawable/bg_pill_dark"
+                                android:gravity="center"
+                                android:paddingHorizontal="12dp"
+                                android:text="🔍 فحص الأمان"
+                                android:textColor="@color/text_light"
+                                android:textSize="11.5sp" />
+
+                            <TextView
+                                android:id="@+id/chipGemFetchData"
+                                android:layout_width="wrap_content"
+                                android:layout_height="32dp"
+                                android:layout_marginEnd="6dp"
+                                android:background="@drawable/bg_pill_dark"
+                                android:gravity="center"
+                                android:paddingHorizontal="12dp"
+                                android:text="🗂️ جلب البيانات"
+                                android:textColor="@color/text_light"
+                                android:textSize="11.5sp" />
+
+                            <TextView
+                                android:id="@+id/chipGemDownloadJson"
+                                android:layout_width="wrap_content"
+                                android:layout_height="32dp"
+                                android:background="@drawable/bg_pill_dark"
+                                android:gravity="center"
+                                android:paddingHorizontal="12dp"
+                                android:text="📥 google-services.json"
+                                android:textColor="@color/text_light"
+                                android:textSize="11.5sp" />
+                        </LinearLayout>
+                    </HorizontalScrollView>
+
+                    <EditText
+                        android:id="@+id/etAiExistingProject"
+                        android:layout_width="match_parent"
+                        android:layout_height="42dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="معرف مشروع حالي اختياري (مثال: studio-wu6gy)"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/text_light"
+                        android:textColorHint="@color/text_muted"
+                        android:textSize="12sp" />
+
+                    <ScrollView
+                        android:id="@+id/svAiChat"
+                        android:layout_width="match_parent"
+                        android:layout_height="220dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/bg_input"
+                        android:padding="10dp">
+
+                        <LinearLayout
+                            android:id="@+id/llAiChatMessages"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:orientation="vertical" />
+                    </ScrollView>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:gravity="center_vertical"
+                        android:orientation="horizontal">
+
+                        <EditText
+                            android:id="@+id/etAiChatInput"
+                            android:layout_width="0dp"
+                            android:layout_height="44dp"
+                            android:layout_marginEnd="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input"
+                            android:hint="اكتب أمرك (مثال: تهيئة، ملف جديد، أنشئ متجر...)"
+                            android:paddingHorizontal="12dp"
+                            android:textColor="@color/text_light"
+                            android:textColorHint="@color/text_muted"
+                            android:textSize="12.5sp" />
+
+                        <TextView
+                            android:id="@+id/btnAiSend"
+                            android:layout_width="68dp"
+                            android:layout_height="44dp"
+                            android:background="@drawable/bg_pill_emerald"
+                            android:gravity="center"
+                            android:text="إرسال"
+                            android:textColor="@color/emerald_accent"
+                            android:textSize="13sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvAiLiveSteps"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text=""
+                        android:textColor="@color/emerald_accent"
+                        android:textSize="11.5sp" />
+                </LinearLayout>
+
+                <!-- Legacy AI controls kept cleanly hidden/accessible -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:visibility="gone">
+                    <EditText android:id="@+id/etAiPrompt" android:layout_width="match_parent" android:layout_height="wrap_content" />
+                    <CheckBox android:id="@+id/cbAiSecureRules" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" />
+                    <TextView android:id="@+id/btnAiStartRun" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:id="@+id/btnAiDownloadGoogleJson" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:id="@+id/chipAiStore" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:id="@+id/chipAiDelivery" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:id="@+id/chipAiClinic" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <TextView android:id="@+id/chipAiSales" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ==================== TAB 1: PROJECT &amp; ONE-CLICK SETUP ==================== -->
+            <LinearLayout
+                android:id="@+id/secProject"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <!-- Google Account &amp; Quick Provisioning Card -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="1️⃣ حساب Google والربط السريع (بدون متصفح)"
+                        android:textColor="@color/gold_soft"
+                        android:textSize="13.5sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/btnGoogleLogin"
+                            android:layout_width="0dp"
+                            android:layout_height="44dp"
+                            android:layout_marginEnd="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_pill_gold"
+                            android:gravity="center"
+                            android:text="G  دخول / تبديل حساب قوقل"
+                            android:textColor="@color/gold_soft"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/btnFetchMyProjects"
+                            android:layout_width="0dp"
+                            android:layout_height="44dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_pill_emerald"
+                            android:gravity="center"
+                            android:text="☁️ جلب مشاريعي"
+                            android:textColor="@color/emerald_accent"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/btnNewProject"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_marginEnd="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_pill_dark"
+                            android:gravity="center"
+                            android:text="➕ ملف عميل جديد"
+                            android:textColor="@color/text_light"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/btnImportGoogleServices"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_pill_dark"
+                            android:gravity="center"
+                            android:text="📂 استيراد JSON"
+                            android:textColor="@color/text_light"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/btnAiAutoSetup"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_pill_emerald"
+                        android:gravity="center"
+                        android:text="⚡ إنشاء مشروع Firebase جديد بالكامل (AI)"
+                        android:textColor="@color/emerald_accent"
+                        android:textSize="12.5sp"
+                        android:textStyle="bold" />
+                </LinearLayout>
+
+                <!-- Project Form Card -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="2️⃣ بيانات المشروع وحساب المدير"
+                        android:textColor="@color/gold_soft"
+                        android:textSize="13.5sp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/etClientName"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="اسم المشروع / العميل (مثال: جود كارد أو متجر)"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/text_light"
+                        android:textColorHint="@color/text_muted"
+                        android:textSize="12.5sp" />
+
+                    <EditText
+                        android:id="@+id/etProjectId"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="Project ID (مثال: studio-wu6gy)"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/text_light"
+                        android:textColorHint="@color/text_muted"
+                        android:textSize="12.5sp" />
+
+                    <EditText
+                        android:id="@+id/etDbUrl"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="رابط Realtime Database (يُولّد تلقائياً عند تركه)"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/text_light"
+                        android:textColorHint="@color/text_muted"
+                        android:textSize="12sp" />
+
+                    <EditText
+                        android:id="@+id/etApiKey"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="Web API Key (AIzaSy...)"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/text_light"
+                        android:textColorHint="@color/text_muted"
+                        android:textSize="12sp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+
+                        <EditText
+                            android:id="@+id/etWebClientId"
+                            android:layout_width="0dp"
+                            android:layout_height="44dp"
+                            android:layout_marginEnd="6dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input"
+                            android:hint="Web Client ID (اختياري)"
+                            android:paddingHorizontal="12dp"
+                            android:textColor="@color/text_light"
+                            android:textColorHint="@color/text_muted"
+                            android:textSize="11.5sp" />
+
+                        <TextView
+                            android:id="@+id/btnAutoWebClientId"
+                            android:layout_width="wrap_content"
+                            android:layout_height="44dp"
+                            android:background="@drawable/bg_pill_dark"
+                            android:gravity="center"
+                            android:paddingHorizontal="12dp"
+                            android:text="جلب"
+                            android:textColor="@color/gold_soft"
+                            android:textSize="12sp" />
+                    </LinearLayout>
+
+                    <EditText
+                        android:id="@+id/etAdminEmail"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="بريد المدير (Admin Email)"
+                        android:inputType="textEmailAddress"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/text_light"
+                        android:textColorHint="@color/text_muted"
+                        android:textSize="12.5sp" />
+
+                    <EditText
+                        android:id="@+id/etAdminPassword"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="كلمة سر المدير (6 أحرف فأكثر)"
+                        android:inputType="textPassword"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/text_light"
+                        android:textColorHint="@color/text_muted"
+                        android:textSize="12.5sp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/btnSaveProject"
+                            android:layout_width="0dp"
+                            android:layout_height="44dp"
+                            android:layout_marginEnd="8dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_pill_gold"
+                            android:gravity="center"
+                            android:text="💾 حفظ الملف"
+                            android:textColor="@color/gold_soft"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/btnAdminLogin"
+                            android:layout_width="0dp"
+                            android:layout_height="44dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_pill_dark"
+                            android:gravity="center"
+                            android:text="🔐 دخول المدير"
+                            android:textColor="@color/text_light"
+                            android:textSize="12.5sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/btnQuickInitDb"
+                        android:layout_width="match_parent"
+                        android:layout_height="48dp"
+                        android:layout_marginTop="10dp"
+                        android:background="@drawable/bg_pill_emerald"
+                        android:gravity="center"
+                        android:text="🚀 التهيئة الشاملة (القاعدة + المصادقة + المدير + القواعد)"
+                        android:textColor="@color/emerald_accent"
+                        android:textSize="12.5sp"
+                        android:textStyle="bold" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+
+                        <TextView
+                            android:id="@+id/btnDownloadGoogleServices"
+                            android:layout_width="0dp"
+                            android:layout_height="40dp"
+                            android:layout_marginEnd="6dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_pill_dark"
+                            android:gravity="center"
+                            android:text="📥 google-services.json"
+                            android:textColor="@color/text_light"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:id="@+id/btnTestAnon"
+                            android:layout_width="0dp"
+                            android:layout_height="40dp"
+                            android:layout_marginEnd="6dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_pill_dark"
+                            android:gravity="center"
+                            android:text="🧪 فحص Anonymous"
+                            android:textColor="@color/text_light"
+                            android:textSize="11sp" />
+
+                        <TextView
+                            android:id="@+id/btnShareClientSummary"
+                            android:layout_width="0dp"
+                            android:layout_height="40dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_pill_dark"
+                            android:gravity="center"
+                            android:text="📋 نسخ الملخص"
+                            android:textColor="@color/text_light"
+                            android:textSize="11sp" />
+                    </LinearLayout>
+                </LinearLayout>
+
+                <!-- Checklist &amp; Saved Profiles -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:id="@+id/tvChecklist"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="قائمة الجاهزية"
+                        android:textColor="@color/text_light"
+                        android:textSize="12sp" />
+
+                    <TextView
+                        android:id="@+id/btnSmartNextStep"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_pill_gold"
+                        android:gravity="center"
+                        android:text="➡️ الخطوة الذكية التالية"
+                        android:textColor="@color/gold_soft"
+                        android:textSize="12sp"
+                        android:textStyle="bold" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="12dp"
+                        android:text="المشاريع والملفات المحفوظة:"
+                        android:textColor="@color/text_muted"
+                        android:textSize="12sp" />
+
+                    <LinearLayout
+                        android:id="@+id/llSavedProjects"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:orientation="vertical" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ==================== TAB 2: DATA EXPLORER ==================== -->
+            <LinearLayout
+                android:id="@+id/secData"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
+
+                        <EditText
+                            android:id="@+id/etDbPath"
+                            android:layout_width="0dp"
+                            android:layout_height="42dp"
+                            android:layout_marginEnd="6dp"
+                            android:layout_weight="1"
+                            android:background="@drawable/bg_input"
+                            android:hint="/"
+                            android:paddingHorizontal="12dp"
+                            android:text="/"
+                            android:textColor="@color/text_light"
+                            android:textSize="12.5sp" />
+
+                        <TextView
+                            android:id="@+id/btnPathUp"
+                            android:layout_width="42dp"
+                            android:layout_height="42dp"
+                            android:layout_marginEnd="6dp"
+                            android:background="@drawable/bg_pill_dark"
+                            android:gravity="center"
+                            android:text="⬆️"
+                            android:textColor="@color/text_light" />
+
+                        <TextView
+                            android:id="@+id/btnLoadPath"
+                            android:layout_width="64dp"
+                            android:layout_height="42dp"
+                            android:background="@drawable/bg_pill_emerald"
+                            android:gravity="center"
+                            android:text="جلب"
+                            android:textColor="@color/emerald_accent"
+                            android:textSize="12sp"
+                            android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <HorizontalScrollView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:scrollbars="none">
+
+                        <LinearLayout
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:orientation="horizontal">
+
+                            <TextView android:id="@+id/chipRoot" android:layout_width="wrap_content" android:layout_height="30dp" android:layout_marginEnd="6dp" android:background="@drawable/bg_pill_dark" android:gravity="center" android:paddingHorizontal="10dp" android:text="/" android:textColor="@color/text_light" android:textSize="11sp" />
+                            <TextView android:id="@+id/chipConfig" android:layout_width="wrap_content" android:layout_height="30dp" android:layout_marginEnd="6dp" android:background="@drawable/bg_pill_dark" android:gravity="center" android:paddingHorizontal="10dp" android:text="system_config" android:textColor="@color/text_light" android:textSize="11sp" />
+                            <TextView android:id="@+id/chipCustomers" android:layout_width="wrap_content" android:layout_height="30dp" android:layout_marginEnd="6dp" android:background="@drawable/bg_pill_dark" android:gravity="center" android:paddingHorizontal="10dp" android:text="customers" android:textColor="@color/text_light" android:textSize="11sp" />
+                            <TextView android:id="@+id/chipOrders" android:layout_width="wrap_content" android:layout_height="30dp" android:background="@drawable/bg_pill_dark" android:gravity="center" android:paddingHorizontal="10dp" android:text="orders" android:textColor="@color/text_light" android:textSize="11sp" />
+                        </LinearLayout>
+                    </HorizontalScrollView>
+
+                    <EditText
+                        android:id="@+id/etDataSearch"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="بحث داخل البيانات..."
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/text_light"
+                        android:textColorHint="@color/text_muted"
+                        android:textSize="12sp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+
+                        <TextView android:id="@+id/btnAddNode" android:layout_width="0dp" android:layout_height="38dp" android:layout_marginEnd="6dp" android:layout_weight="1" android:background="@drawable/bg_pill_gold" android:gravity="center" android:text="➕ إضافة عقدة" android:textColor="@color/gold_soft" android:textSize="11.5sp" android:textStyle="bold" />
+                        <TextView android:id="@+id/btnCopyJson" android:layout_width="0dp" android:layout_height="38dp" android:layout_marginEnd="6dp" android:layout_weight="1" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="📋 نسخ JSON" android:textColor="@color/text_light" android:textSize="11.5sp" />
+                        <TextView android:id="@+id/btnExportBackup" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="💾 نسخة احتياطية" android:textColor="@color/text_light" android:textSize="11.5sp" />
+                    </LinearLayout>
+
+                    <TextView
+                        android:id="@+id/tvDataSummary"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="اضغط جلب لعرض البيانات"
+                        android:textColor="@color/text_muted"
+                        android:textSize="11.5sp" />
+
+                    <LinearLayout
+                        android:id="@+id/llDataNodes"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="vertical" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ==================== TAB 3: SECURITY RULES ==================== -->
+            <LinearLayout
+                android:id="@+id/secRules"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="🛡️ محرر قواعد الأمان (Realtime Database Rules)"
+                        android:textColor="@color/gold_soft"
+                        android:textSize="13.5sp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/etDbSecret"
+                        android:layout_width="match_parent"
+                        android:layout_height="40dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_input"
+                        android:hint="Database Secret اختياري (يعمل تلقائياً بتوكن قوقل)"
+                        android:paddingHorizontal="12dp"
+                        android:textColor="@color/text_light"
+                        android:textColorHint="@color/text_muted"
+                        android:textSize="11.5sp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+
+                        <TextView android:id="@+id/btnFetchRules" android:layout_width="0dp" android:layout_height="40dp" android:layout_marginEnd="8dp" android:layout_weight="1" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="📥 جلب القواعد" android:textColor="@color/text_light" android:textSize="12sp" />
+                        <TextView android:id="@+id/btnPublishRules" android:layout_width="0dp" android:layout_height="40dp" android:layout_weight="1" android:background="@drawable/bg_pill_emerald" android:gravity="center" android:text="🚀 نشر القواعد" android:textColor="@color/emerald_accent" android:textSize="12sp" android:textStyle="bold" />
+                    </LinearLayout>
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+
+                        <TextView android:id="@+id/btnTplSecure" android:layout_width="0dp" android:layout_height="34dp" android:layout_marginEnd="6dp" android:layout_weight="1" android:background="@drawable/bg_pill_gold" android:gravity="center" android:text="قالب آمن" android:textColor="@color/gold_soft" android:textSize="11sp" />
+                        <TextView android:id="@+id/btnTplReadOnly" android:layout_width="0dp" android:layout_height="34dp" android:layout_marginEnd="6dp" android:layout_weight="1" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="قراءة فقط" android:textColor="@color/text_light" android:textSize="11sp" />
+                        <TextView android:id="@+id/btnTplLockAll" android:layout_width="0dp" android:layout_height="34dp" android:layout_weight="1" android:background="@drawable/bg_pill_rose" android:gravity="center" android:text="إغلاق كامل" android:textColor="@color/rose_alert" android:textSize="11sp" />
+                    </LinearLayout>
+
+                    <CheckBox android:id="@+id/cbRuleAuthRead" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6dp" android:text="السماح بالقراءة للمصادقين فقط (auth != null)" android:textColor="@color/text_light" android:textSize="11.5sp" />
+                    <CheckBox android:id="@+id/cbRuleAdminWrite" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="تقييد تعديل الإعدادات بالمدير فقط" android:textColor="@color/text_light" android:textSize="11.5sp" />
+                    <CheckBox android:id="@+id/cbRuleClientCreate" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="السماح للعميل بإضافة الطلبات والملفات" android:textColor="@color/text_light" android:textSize="11.5sp" />
+
+                    <EditText
+                        android:id="@+id/etRulesJson"
+                        android:layout_width="match_parent"
+                        android:layout_height="200dp"
+                        android:layout_marginTop="8dp"
+                        android:background="@drawable/bg_input"
+                        android:fontFamily="monospace"
+                        android:gravity="top|start"
+                        android:padding="10dp"
+                        android:textColor="@color/emerald_accent"
+                        android:textSize="11sp" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:orientation="horizontal">
+
+                        <TextView android:id="@+id/btnCopyRules" android:layout_width="0dp" android:layout_height="38dp" android:layout_marginEnd="8dp" android:layout_weight="1" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="📋 نسخ القواعد" android:textColor="@color/text_light" android:textSize="11.5sp" />
+                        <TextView android:id="@+id/btnOpenRulesConsole" android:layout_width="0dp" android:layout_height="38dp" android:layout_weight="1" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="🌐 فتح صفحة Rules" android:textColor="@color/text_light" android:textSize="11.5sp" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ==================== TAB 4: AUDIT ==================== -->
+            <LinearLayout
+                android:id="@+id/secAudit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView
+                        android:id="@+id/btnRunAudit"
+                        android:layout_width="match_parent"
+                        android:layout_height="44dp"
+                        android:background="@drawable/bg_pill_emerald"
+                        android:gravity="center"
+                        android:text="🔍 تشغيل الفحص الأمني والحجم الآن"
+                        android:textColor="@color/emerald_accent"
+                        android:textSize="13sp"
+                        android:textStyle="bold" />
+
+                    <TextView android:id="@+id/tvSecurityResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="10dp" android:text="نتيجة الأمان: لم يُفحص بعد" android:textColor="@color/text_light" android:textSize="12sp" />
+                    <TextView android:id="@+id/btnQuickFixSecurity" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="8dp" android:background="@drawable/bg_pill_rose" android:gravity="center" android:text="🛡️ إصلاح وتأمين القواعد فوراً" android:textColor="@color/rose_alert" android:textSize="12sp" android:textStyle="bold" android:visibility="gone" />
+                    <TextView android:id="@+id/tvAnonTestResult" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="المصادقة المجهولة: لم تُفحص بعد" android:textColor="@color/text_muted" android:textSize="12sp" />
+                    <TextView android:id="@+id/tvSizeSummary" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:text="الحجم المستهلك: -" android:textColor="@color/gold_soft" android:textSize="12sp" />
+                    <ProgressBar android:id="@+id/progressQuota" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="10dp" android:layout_marginTop="6dp" android:max="100" />
+                    <LinearLayout android:id="@+id/llSizeBreakdown" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="8dp" android:orientation="vertical" />
+                    <TextView android:id="@+id/btnCopyAuditReport" android:layout_width="match_parent" android:layout_height="40dp" android:layout_marginTop="10dp" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="📋 نسخ تقرير الفحص" android:textColor="@color/text_light" android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- ==================== TAB 5: LINKS ==================== -->
+            <LinearLayout
+                android:id="@+id/secLinks"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_card"
+                    android:orientation="vertical"
+                    android:padding="14dp">
+
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="🔗 روابط Firebase السريعة" android:textColor="@color/gold_soft" android:textSize="13.5sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/btnLinkRules" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="10dp" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="🛡️ قواعد Realtime Database" android:textColor="@color/text_light" android:textSize="12sp" />
+                    <TextView android:id="@+id/btnLinkData" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="8dp" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="🗂️ مستعرض البيانات" android:textColor="@color/text_light" android:textSize="12sp" />
+                    <TextView android:id="@+id/btnLinkProviders" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="8dp" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="🔑 طرق تسجيل الدخول (Sign-in)" android:textColor="@color/text_light" android:textSize="12sp" />
+                    <TextView android:id="@+id/btnLinkUsers" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="8dp" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="👥 المستخدمون (Users)" android:textColor="@color/text_light" android:textSize="12sp" />
+                    <TextView android:id="@+id/btnLinkUsage" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="8dp" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="📊 الاستهلاك (Usage)" android:textColor="@color/text_light" android:textSize="12sp" />
+                    <TextView android:id="@+id/btnLinkSettings" android:layout_width="match_parent" android:layout_height="42dp" android:layout_marginTop="8dp" android:background="@drawable/bg_pill_dark" android:gravity="center" android:text="⚙️ إعدادات المشروع" android:textColor="@color/text_light" android:textSize="12sp" />
+                </LinearLayout>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
