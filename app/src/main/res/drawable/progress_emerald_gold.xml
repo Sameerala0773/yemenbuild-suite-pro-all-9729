@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@android:id/background">
+        <shape>
+            <corners android:radius="8dp" />
+            <solid android:color="@color/bg_card_alt" />
+            <stroke android:width="1dp" android:color="@color/border_subtle" />
+        </shape>
+    </item>
+    <item android:id="@android:id/progress">
+        <clip>
+            <shape>
+                <corners android:radius="8dp" />
+                <gradient
+                    android:angle="0"
+                    android:startColor="@color/accent_emerald"
+                    android:centerColor="@color/accent_emerald_light"
+                    android:endColor="@color/accent_gold" />
+            </shape>
+        </clip>
+    </item>
+</layer-list>
